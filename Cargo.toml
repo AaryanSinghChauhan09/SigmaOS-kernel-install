@@ -1,0 +1,15 @@
+[package]
+name = "sigmaos_kernel_install"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Kernel+initramfs installer: /boot layout, versioned images, retention policy, bootloader entry generation"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-install"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "1"
