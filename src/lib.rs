@@ -177,7 +177,8 @@ pub fn plan_install(
     };
     all.push(&new_entry);
     all.sort_by(|a, b| b.release.cmp(&a.release));
-    let stale: Vec<InstalledKernel> = all.iter().skip(keep).map(|k| (*k).clone()).collect();
+    let mut stale: Vec<InstalledKernel> = all.iter().skip(keep).map(|k| (*k).clone()).collect();
+    stale.reverse(); // report oldest first
 
     let boot_entry = render_entry(bootloader, boot_dir, new_kernel, kernel_args);
 
