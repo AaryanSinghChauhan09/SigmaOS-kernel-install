@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kernel-install-maintenance
-description: Maintain SigmaOS-kernel-install (system): Kernel+initramfs installer: /boot layout, versioned images, retention policy, bootloader entry generation
+description: "Maintain SigmaOS-kernel-install (system): Kernel+initramfs installer: /boot layout, versioned images, retention policy, bootloader entry generation"
 ---
 
 # SigmaOS-kernel-install Maintenance & Parity Skill
