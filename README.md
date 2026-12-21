@@ -1,8 +1,49 @@
 # SigmaOS-kernel-install
 
-Kernel+initramfs installer: /boot layout, versioned images, retention policy, bootloader entry generation
+Kernel image installer for SigmaOS — stages `vmlinuz`/`initramfs` pairs
+into a boot directory, prunes stale kernels, and emits bootloader-entry
+descriptions (entries themselves are printed for manual placement since
+they live outside the boot dir).
+
+- **Category:** Boot
+- **Language:** Rust
+- **Provides:** `sigmaos-kernel-install`
+
+## CLI
+
+```
+sigmaos-kernel-install list --boot-dir <dir>
+
+sigmaos-kernel-install add --boot-dir <dir> --release <rel>
+    --image <vmlinuz> [--initramfs <img>] [--bootloader <bl>]
+    [--keep <n>] [--args "<cmdline>"] [--apply]
+```
+
+`add` always prints the install plan first (files copied, stale kernels
+pruned, bootloader entry); file operations and stale removals only run
+with `--apply`. `--bootloader` accepts the `Bootloader` enum values via
+`Bootloader::parse`.
+
+## Library
+
+- `KernelImage`, `BootFile`, `InstalledKernel` models
+- `InstallPlan` — computed plan (copies + prunes + entry)
+- `KernelImage::validate_release` — release-name validation
+- `InstallError` — fail-fast error enum
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
+Part of the SigmaOS multi-repository component ecosystem.
 
 ## See Also
 
-- [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
-- [tools-sigmaos.sh](tools-sigmaos.sh) — interconnect script for SigmaOS components
+- [SigmaOS-bootctl](https://github.com/AaryanSinghChauhan09/SigmaOS-bootctl) — boot entry registry
+- [SigmaOS-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel) — kernel build
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
