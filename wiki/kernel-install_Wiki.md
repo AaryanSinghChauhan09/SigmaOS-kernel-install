@@ -6,7 +6,7 @@ Kernel+initramfs installer: /boot layout, versioned images, retention policy, bo
 
 SigmaOS-kernel-install is a SigmaOS component. **Kind:** bootloader · **Category:** system
 
-**Provides:** `kernel` `initramfs` `boot`
+**Provides:** `kernel`, `initramfs`, `boot`
 
 **Depends on:** (none)
 
