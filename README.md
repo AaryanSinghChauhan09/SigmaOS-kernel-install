@@ -7,7 +7,7 @@ they live outside the boot dir).
 
 - **Category:** Boot
 - **Language:** Rust
-- **Provides:** `sigmaos-kernel-install`
+- **Provides:** `kernel`, `initramfs`, `boot`
 
 ## CLI
 
