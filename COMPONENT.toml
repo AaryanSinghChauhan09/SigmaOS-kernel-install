@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-kernel-install"
+name = "SigmaOS-kernel-install"
 kind = "bootloader"
 version = "0.1.0"
 format = "cargo"
