@@ -8,6 +8,7 @@ kind = "bootloader"
 version = "0.1.0"
 format = "cargo"
 id = "sigmaos-kernel-install"
+language = "rust"
 license = "GPL-3.0-or-later"
 description = "Kernel+initramfs installer: /boot layout, versioned images, retention policy, bootloader entry generation"
 
