@@ -50,5 +50,5 @@ Part of the SigmaOS multi-repository component ecosystem.
 ## See Also
 
 - [SigmaOS-bootctl](https://github.com/AaryanSinghChauhan09/SigmaOS-bootctl) — boot entry registry
-- [SigmaOS-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel) — kernel build
+- [SigmaOS-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel) — Kernel interface for SigmaOS userspace — read-only inspection: release/version, boot cmdline, loaded modules, sysctl params, feature probes (namespaces, cgroups, eBPF, io_uring, LSM)
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
